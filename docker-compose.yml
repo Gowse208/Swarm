@@ -1,0 +1,21 @@
+version: '3.8'
+services:
+  java:
+    image: gowse/java
+    ports:
+      - "80:80"
+    deploy:
+      replicas: 3
+  python:
+    image: gowse/python
+    ports:
+      - "81:80"
+    deploy:
+      replicas: 3
+  aws:
+    image: gowse/aws
+    ports:
+     - "82:80"
+    deploy:
+     replicas: 3
+
